@@ -11,6 +11,13 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware): void {
+            $middleware->trustProxies(
+        at: '*',
+        headers: \Illuminate\Http\Request::HEADER_X_FORWARDED_FOR |
+                 \Illuminate\Http\Request::HEADER_X_FORWARDED_HOST |
+                 \Illuminate\Http\Request::HEADER_X_FORWARDED_PORT |
+                 \Illuminate\Http\Request::HEADER_X_FORWARDED_PROTO
+    );
         $middleware->alias([
             'admin' => \App\Http\Middleware\AdminMiddleware::class,
         ]);
