@@ -43,15 +43,15 @@
             <div class="grid grid-cols-2 gap-2.5">
                 <form action="{{ route('login.demo', 'admin') }}" method="POST">
                     @csrf
-                    <button type="submit" class="w-full py-2 px-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold transition">
+                    <!-- <button type="submit" class="w-full py-2 px-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold transition">
                         Demo Admin
-                    </button>
+                    </button> -->
                 </form>
                 <form action="{{ route('login.demo', 'client') }}" method="POST">
                     @csrf
-                    <button type="submit" class="w-full py-2 px-3 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-semibold transition">
+                    <!-- <button type="submit" class="w-full py-2 px-3 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-semibold transition">
                         Demo Client
-                    </button>
+                    </button> -->
                 </form>
             </div>
             <p class="text-[11px] text-slate-400 mt-2 text-center">Admin: admin@nusabus.id / password &bull; Client: client@nusabus.id / password</p>
